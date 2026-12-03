@@ -1,5 +1,57 @@
 [
     {
+        "title": "Head of (Digital) Marketing",
+        "company": "Hartmann Consultants",
+        "location": "München",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-03",
+        "pub_date": "",
+        "mail_date": "2026-12-03",
+        "score": 105
+    },
+    {
+        "title": "Senior Product Manager (m/w/d)",
+        "company": "Skalar",
+        "location": "München",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-03",
+        "pub_date": "",
+        "mail_date": "2026-12-03",
+        "score": 90
+    },
+    {
+        "title": "Account Manager Atlassian Lizenzvertrieb - Confluence & Google Workspace",
+        "company": "Seibert Group GmbH",
+        "location": "Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-03",
+        "pub_date": "2026-12-01",
+        "mail_date": "2026-12-03",
+        "score": 83
+    },
+    {
+        "title": "Senior Manager, Performance Marketing",
+        "company": "CoVet",
+        "location": "",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Match",
+        "date_added": "2026-12-03",
+        "pub_date": "",
+        "mail_date": "2026-12-02",
+        "score": 80
+    },
+    {
         "title": "Google Partnership & Alliances Sales Specialist (m/f/d)",
         "company": "Capco",
         "location": "Frankfurt am Main, Deutschland",
