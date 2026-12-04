@@ -1,5 +1,57 @@
 [
     {
+        "title": "Field Sales Representative, Google Cloud",
+        "company": "Google",
+        "location": "Berlin, Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-04",
+        "pub_date": "",
+        "mail_date": "2026-12-04",
+        "score": 83
+    },
+    {
+        "title": "Performance Marketing Manager (m/w/d) - Fokus Google Ads & Meta Ads",
+        "company": "keyperformance GmbH",
+        "location": "Köln, Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-04",
+        "pub_date": "2026-12-03",
+        "mail_date": "2026-12-04",
+        "score": 83
+    },
+    {
+        "title": "Creative Business Lead (German, English)",
+        "company": "Google",
+        "location": "Hamburg, Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-04",
+        "pub_date": "2026-12-02",
+        "mail_date": "2026-12-04",
+        "score": 68
+    },
+    {
+        "title": "Refraktivmanager / Kataraktmanager (m/w/d) in Elternzeitvertretung 1,5-2 Jahre",
+        "company": "Smile Eyes",
+        "location": "München, Bayern",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-04",
+        "pub_date": "",
+        "mail_date": "2026-12-03",
+        "score": 60
+    },
+    {
         "title": "Head of (Digital) Marketing",
         "company": "Hartmann Consultants",
         "location": "München",
