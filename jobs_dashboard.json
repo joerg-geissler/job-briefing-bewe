@@ -1,5 +1,57 @@
 [
     {
+        "title": "Google Cloud Consultant",
+        "company": "Reply Deutschland SE",
+        "location": "München, Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-15",
+        "pub_date": "2026-12-13",
+        "mail_date": "2026-12-14",
+        "score": 101
+    },
+    {
+        "title": "SEA Manager (alle Geschlechter)",
+        "company": "BSTN Store GmbH",
+        "location": "München",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-15",
+        "pub_date": "",
+        "mail_date": "2026-12-15",
+        "score": 90
+    },
+    {
+        "title": "KI Content Creator (m/w/d)",
+        "company": "Goodmengroup",
+        "location": "",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Match",
+        "date_added": "2026-12-15",
+        "pub_date": "",
+        "mail_date": "2026-12-15",
+        "score": 80
+    },
+    {
+        "title": "Referentin (m/w/d) Externe Kommunikation",
+        "company": "SOS-Kinderdorf e.V",
+        "location": "München",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-15",
+        "pub_date": "",
+        "mail_date": "2026-12-15",
+        "score": 60
+    },
+    {
         "title": "Senior Shopper Marketing Manager",
         "company": "Haleon",
         "location": "München",
