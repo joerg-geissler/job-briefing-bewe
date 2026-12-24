@@ -1,5 +1,44 @@
 [
     {
+        "title": "Digital Content Manager",
+        "company": "Red Bull",
+        "location": "München",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "Indeed Alert",
+        "date_added": "2026-12-24",
+        "pub_date": "",
+        "mail_date": "2026-12-23",
+        "score": 90
+    },
+    {
+        "title": "Senior Staff Software Engineer, Full Stack (m/w/d)",
+        "company": "Google",
+        "location": "Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-24",
+        "pub_date": "2026-12-22",
+        "mail_date": "2026-12-23",
+        "score": 53
+    },
+    {
+        "title": "Senior Customer Engineer, Platform, Mobility, DACH (English, German)",
+        "company": "Google",
+        "location": "Frankfurt am Main, Deutschland",
+        "url": "",
+        "salary_text": "",
+        "salary_val": 0,
+        "source": "#GOOGLE",
+        "date_added": "2026-12-24",
+        "pub_date": "2026-12-22",
+        "mail_date": "2026-12-23",
+        "score": 53
+    },
+    {
         "title": "Senior Performance Marketing Manager Google (m/w/d) - remote",
         "company": "MetaFlow",
         "location": "Deutschland",
